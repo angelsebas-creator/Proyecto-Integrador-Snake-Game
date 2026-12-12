@@ -67,9 +67,7 @@ Descargar o clonar el repositorio.
 
 Abrir la carpeta del proyecto en Visual Studio Code.
 
-Ejecutar el archivo principal con el siguiente comando:
-
-python3 main.py
+Ejecutar el archivo principal.
 
 8. Diagramas del proyecto
 
