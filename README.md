@@ -51,15 +51,7 @@ GitHub: plataforma utilizada para almacenar y compartir el proyecto.
 
 El proyecto está organizado de la siguiente manera:
 
-Snake_Game/
-│
-├── main.py
-│
-├── diagramas/
-│   ├── diagrama_funcionalidad.png
-│   └── diagrama_arquitectura.png
-│
-└── README.md
+Proyecto-Integrador es la principal carpeta, en esa carpeta hay dos capetas secundarias más en la caul la primera tiene el codigo completo y la segunda los diagramas de flujo y el avance.
 
 7. Instalación y ejecución
 
